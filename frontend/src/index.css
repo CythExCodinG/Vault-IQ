@@ -1,0 +1,260 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light Theme (Default fallback if .dark class is absent) */
+    --theme-background: #f8fafc;
+    --theme-foreground: #0f172a;
+    --theme-primary: #2563eb;
+    --theme-primary-foreground: #ffffff;
+    --theme-secondary: #64748b;
+    --theme-secondary-foreground: #ffffff;
+    --theme-surface: #ffffff;
+    --theme-surface-container-low: #f8fafc;
+    --theme-secondary-fixed-dim: #94a3b8;
+    --theme-on-tertiary-fixed: #26190e;
+    --theme-on-secondary-fixed-variant: #475569;
+    --theme-tertiary: #b45309;
+    --theme-surface-container-highest: #e2e8f0;
+    --theme-surface-variant: #f1f5f9;
+    --theme-tertiary-fixed: #ffedd5;
+    --theme-on-secondary-container: #1e293b;
+    --theme-secondary-fixed: #e2e8f0;
+    --theme-on-secondary-fixed: #0f172a;
+    --theme-surface-dim: #f1f5f9;
+    --theme-tertiary-container: #ffedd5;
+    --theme-on-primary-fixed: #ffffff;
+    --theme-inverse-primary: #2563eb;
+    --theme-on-error-container: #7f1d1d;
+    --theme-inverse-surface: #0f172a;
+    --theme-outline: #cbd5e1;
+    --theme-surface-tint: #2563eb;
+    --theme-on-surface: #0f172a;
+    --theme-outline-variant: #e2e8f0;
+    --theme-primary-fixed: #dbeafe;
+    --theme-on-primary-fixed-variant: #1e40af;
+    --theme-surface-container-high: #f8fafc;
+    --theme-tertiary-fixed-dim: #fed7aa;
+    --theme-on-tertiary: #ffffff;
+    --theme-primary-container: #eff6ff;
+    --theme-on-tertiary-container: #7c2d12;
+    --theme-inverse-on-surface: #f8fafc;
+    --theme-on-tertiary-fixed-variant: #431407;
+    --theme-secondary-container: #f1f5f9;
+    --theme-error: #ef4444;
+    --theme-error-container: #fee2e2;
+    --theme-primary-fixed-dim: #93c5fd;
+    --theme-on-primary-container: #1e40af;
+    --theme-on-surface-variant: #475569;
+    --theme-surface-container: #f1f5f9;
+    --theme-on-error: #ffffff;
+    --theme-surface-container-lowest: #ffffff;
+    --theme-on-background: #0f172a;
+    --theme-on-primary: #ffffff;
+    --theme-surface-bright: #ffffff;
+
+    /* Tailwind UI/Shadcn Colors */
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 215 20.2% 65.1%;
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 221.2 83.2% 53.3%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --radius: 0.75rem;
+
+    /* Compatibility variables */
+    --glass-bg: #ffffff;
+    --glass-border: #cbd5e1;
+    --theme-glow: 0 0 40px 5px rgba(0, 0, 0, 0.04);
+  }
+
+  .dark {
+    /* Dark Theme */
+    --theme-background: #131314;
+    --theme-foreground: #e5e2e2;
+    --theme-primary: #c3c6d4;
+    --theme-primary-foreground: #2c303b;
+    --theme-secondary: #c2c6d5;
+    --theme-secondary-foreground: #2b303c;
+    --theme-surface: #131314;
+    --theme-surface-container-low: #1c1b1c;
+    --theme-secondary-fixed-dim: #c2c6d5;
+    --theme-on-tertiary-fixed: #26190e;
+    --theme-on-secondary-fixed-variant: #424753;
+    --theme-tertiary: #dbc2b1;
+    --theme-surface-container-highest: #353435;
+    --theme-surface-variant: #353435;
+    --theme-tertiary-fixed: #f8ddcc;
+    --theme-on-secondary-container: #b4b8c7;
+    --theme-secondary-fixed: #dee2f2;
+    --theme-on-secondary-fixed: #171c27;
+    --theme-surface-dim: #131314;
+    --theme-tertiary-container: #180c04;
+    --theme-on-primary-fixed: #171b26;
+    --theme-inverse-primary: #5a5e6a;
+    --theme-on-error-container: #ffdad6;
+    --theme-inverse-surface: #e5e2e2;
+    --theme-outline: #909096;
+    --theme-surface-tint: #c3c6d4;
+    --theme-on-surface: #e5e2e2;
+    --theme-outline-variant: #46464c;
+    --theme-primary-fixed: #dfe2f1;
+    --theme-on-primary-fixed-variant: #434652;
+    --theme-surface-container-high: #2a2a2b;
+    --theme-tertiary-fixed-dim: #dbc2b1;
+    --theme-on-tertiary: #3d2d22;
+    --theme-primary-container: #0b0f19;
+    --theme-on-tertiary-container: #8d7869;
+    --theme-inverse-on-surface: #313031;
+    --theme-on-tertiary-fixed-variant: #554337;
+    --theme-secondary-container: #444955;
+    --theme-error: #ffb4ab;
+    --theme-error-container: #93000a;
+    --theme-primary-fixed-dim: #c3c6d4;
+    --theme-on-primary-container: #787b88;
+    --theme-on-surface-variant: #c6c6cc;
+    --theme-surface-container: #201f20;
+    --theme-on-error: #690005;
+    --theme-surface-container-lowest: #0e0e0f;
+    --theme-on-background: #e5e2e2;
+    --theme-on-primary: #2c303b;
+    --theme-surface-bright: #3a393a;
+
+    /* Tailwind UI/Shadcn Colors */
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 224.3 76.3% 48%;
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 217.2 91.2% 59.8%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    /* Compatibility variables */
+    --glass-bg: #222222;
+    --glass-border: #666666;
+    --theme-glow: 0 0 60px 10px rgba(195, 198, 212, 0.1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    background-color: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(20px);
+  }
+  .ai-glow {
+    box-shadow: var(--theme-glow);
+  }
+  .metric-gradient {
+    background: linear-gradient(135deg, rgba(195, 198, 212, 0.1) 0%, rgba(22, 27, 38, 0) 100%);
+  }
+  .chart-glow {
+    filter: drop-shadow(0 0 8px rgba(195, 198, 212, 0.5));
+  }
+}
+
+/* Custom Scrollbar for real-time feed */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.1); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.2); }
+
+/* =========================================================
+   COLLEGE PROJECT / BEGINNER MODE OVERRIDES
+   To revert to the "High-Level AI" UI, just DELETE this entire block!
+   ========================================================= */
+
+@layer utilities {
+  /* Remove glassmorphism styling and keep it flat/beginner style but theme-aware */
+  .glass-panel {
+    background-color: var(--glass-bg) !important;
+    border: 1px solid var(--glass-border) !important;
+    backdrop-filter: none !important;
+    border-radius: 4px !important;
+    box-shadow: none !important;
+  }
+  
+  /* Remove glows */
+  .ai-glow, .chart-glow {
+    box-shadow: none !important;
+    filter: none !important;
+  }
+
+  /* Remove background gradients and use surface container color */
+  .metric-gradient, .bg-gradient-to-r, .bg-gradient-to-b {
+    background: var(--theme-surface-container) !important; 
+  }
+
+  /* Remove text gradients */
+  .bg-clip-text {
+    background: none !important;
+    -webkit-text-fill-color: initial !important;
+    color: var(--theme-primary) !important; 
+  }
+
+  /* Use basic Arial font and remove modern letter spacing */
+  body, h1, h2, h3, h4, h5, h6, p, span:not(.material-symbols-outlined), div, button, input {
+    font-family: Arial, Helvetica, sans-serif !important;
+    letter-spacing: normal !important;
+  }
+
+  /* Flatten all rounded corners a bit and remove button shadows */
+  button, input, select, .rounded-xl, .rounded-2xl, .rounded-full {
+    border-radius: 4px !important;
+    box-shadow: none !important;
+  }
+
+  /* Ensure buttons with gradients default to a solid theme-appropriate color in flat mode */
+  button.bg-gradient-to-r, button.bg-gradient-to-b {
+    background: var(--theme-primary) !important;
+    color: var(--theme-primary-foreground) !important;
+  }
+
+  /* Ensure progress bars with gradients default to a flat secondary color */
+  div.bg-gradient-to-r.h-full {
+    background: var(--theme-secondary) !important;
+  }
+
+  /* Make icons look basic but keep them functioning */
+  .material-symbols-outlined {
+    font-variation-settings: normal !important;
+    font-family: 'Material Symbols Outlined' !important;
+  }
+}
+
